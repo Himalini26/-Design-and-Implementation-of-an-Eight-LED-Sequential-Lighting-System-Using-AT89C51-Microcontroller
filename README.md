@@ -1,4 +1,4 @@
-# Experiment 12 — Eight-LED Sequential Lighting System Using AT89C51
+#  Eight-LED Sequential Lighting System Using AT89C51
 
 > **Project name:** LED Motion Engine  
 > **Course:** 19EC408 — Microprocessors and Microcontrollers Laboratory  
